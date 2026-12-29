@@ -2,7 +2,7 @@
   <img src="assets/banner.png" width="100%" alt="Labib Rafat — Android · Windows · Systems">
 </p>
 
-I’m Labib, a computer science student at Leading University in Sylhet. I like building fast, local-first tools for Android and Windows—mostly the kinds of apps I wish existed on my own phone and PC.
+I’m Rafat, a computer science student at Leading University in Sylhet. I like building fast, local-first tools for Android and Windows—mostly the kinds of apps I wish existed on my own phone and PC.
 
 Most of what I work on sits somewhere between UI craft and lower-level tinkering: Material 3 overlays, native C++ audio pipelines, desktop companions, and occasionally resurrecting an old game I miss playing.
 
