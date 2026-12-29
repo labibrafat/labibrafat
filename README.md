@@ -33,3 +33,4 @@ Most of what I work on sits somewhere between UI craft and lower-level tinkering
 When I’m not in Android Studio or Visual Studio, I’m usually playing games, watching movies, or listening to music—which honestly explains why half my repos are music players or game ports.
 
 [Portfolio](https://labibrafat.github.io/portfolio-website/) &nbsp; · &nbsp; [All repositories](https://github.com/labibrafat?tab=repositories) &nbsp; · &nbsp; [Email](mailto:labibrafat3@gmail.com)
+<!-- profile -->
